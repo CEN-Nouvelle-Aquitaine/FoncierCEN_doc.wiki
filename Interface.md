@@ -1,3 +1,3 @@
 Interface principale de FoncierCEN
 
-L'application se veut sobre et efficace avec une entrée cartographique importante.
+L'application se veut sobre et efficace et tournée vers l'aspect cartographique.
