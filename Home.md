@@ -26,7 +26,7 @@ Il faut donc développer sans délai une application qui pourra rendre compte en
 
 Après une rapide analyse des besoins, le développement en interne de l'application est assuré par Rémy LEBRUN (code) et Thomas GACHET (base de données) et le recettage est assuré en continu par l'Antenne Dordogne du CEN.
 
-Après quelques mois, une première version est déployée, testée et mise en production en octobre 2019.
+En quelques mois, une première version est déployée, testée et mise en production en octobre 2019.
 
 <a name="ethique" />
 
