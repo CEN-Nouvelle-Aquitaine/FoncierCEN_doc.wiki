@@ -12,3 +12,10 @@ Sur la carte, les entités s'affichent de manière progressive au fur et à mesu
 4. Section cadastrale
 5. Aires foncières
 6. Parcelles
+
+4 onglets sont disponibles dans le tiers-gauche :+1: 
+
+- Recherche
+- Affichage
+- Parcelles
+- Animation
