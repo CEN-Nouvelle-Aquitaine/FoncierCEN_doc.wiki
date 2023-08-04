@@ -16,6 +16,8 @@ FoncierCEN est une application web qui permet de consigner toutes les informatio
 - Front : Vue.js
 - Database : PostgreSQL/PostGIS
 
+La mise à jour des référentiels ainsi que les intégrations en masse sont réalisées avec l'ETL FME Form et sa version serveur FME Flow.
+
 #### Génèse du projet
 
 Dès le début de l'année 2019, une réflexion est menée au sein du CEN Aquitaine sur la nécéssité d'harmoniser la gestion des informations foncières, un des coeur de métier phare des CEN avec le volet connaissance.
