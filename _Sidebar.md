@@ -11,6 +11,7 @@
     * [[Modifier les informations d'une parcelle|Recherche]]
     * [[Ajouter un événement|Recherche]]
     * [[Modifier un événement|Recherche]]
+  * Préférences d'affichage
 
 
 
