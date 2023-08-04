@@ -1,4 +1,8 @@
+![foncierCEN](images/foncierCEN.png)
+
+
 Bienvenue sur le wiki du projet FoncierCEN!
+
 
 1. <a href="#what">Qu'est ce que FoncierCEN?</a>
 1. <a href="#ethique">Ethique du projet</a>
