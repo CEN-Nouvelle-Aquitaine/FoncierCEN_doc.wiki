@@ -46,16 +46,23 @@ Les contributions au développement sont les bienvenues!
 
 FoncierCEN s'articule autour des concepts suivants :
 
-#### Parcelle cadastrale
+- #### Parcelle cadastrale
 
 Toutes les informations sont saisies par les utilisateurs **à la parcelle cadastrale**, entité la plus précise. Le référentiel utilisé est celui mis à disposition par [Etalab](https://cadastre.data.gouv.fr/datasets/cadastre-etalab).
 
-#### Événements d'animation foncière
+- #### Événements d'animation foncière
 
 L'animation foncière se base sur un **logigramme d’événements** permettant de consigner de manière logique (notion d'événements parent/enfant) l'enchaînement des actions réalisées sur une parcelle, de la simple prise de contact avec un propriétaire jusqu'à l'acquisition.
 
-#### Catégorie d'animation foncière
+- #### Catégorie d'animation foncière
 
 De manière automatique, une parcelle est ainsi classée dans une catégorie d'animation foncière selon le dernier événement associé. On peut ainsi connaître en temps réel les parcelles en **maîtrise foncière ou d'usage** par le CEN (MFU)
 
+- #### Aire prioritaire d'intervention foncière
+
+Les parcelles peuvent être regroupées entre elles au sein d'une aire prioritaire d'intervention foncière. Cela permet de définir des territoires cohérents dans lesquels les parcelles sont suivies en animation foncière.
+
+- #### Site gérés
+
+Au sein d'une Aire prioritaire d'intervention foncière, les parcelles maîtrisées (en MFU) peuvent être regroupées entre elles au sein d'un ou plusieurs sites gérés. Cette entité de référence est la base du travail du CEN pour mener ses actions de gestion et de restauration des milieux naturels ainsi que la mise en place de suivi écologiques.
 
