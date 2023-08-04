@@ -19,5 +19,9 @@ Sur la carte, les entités s'affichent de manière progressive au fur et à mesu
 - Affichage : pour paramétrer ses préférences d'affichage
 
 - Parcelles : activé par défaut pour effectuer des actions sur les parcelles (ajouter des parcelles non suivies ou bien consulter les informations de parcelles existantes. 
+
 3 radio boutons inactifs par défaut sont disponibles quand cet onglet est sélectionné.
-- Animation
+
+- Animation : pour ajouter ou modifier des événements d'animation foncière sur des parcelles suivies
+
+3 radio boutons inactifs par défaut sont disponibles quand cet onglet est sélectionné.
