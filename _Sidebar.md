@@ -2,9 +2,9 @@
   * [[Qu'est-ce que FoncierCEN?|Home#what]]
   * [[Ethique du projet|Home#ethique]]
   * [[Concepts clés|Home#concept]]
+* **Interface de l'application**
 * **Fonctionnalités**
-  * Recherche et consultation
-   * [[Rechercher une parcelle|Recherche]]
+  * Consultation et recherche
     * [[Rechercher une parcelle|Recherche]]
   * Saisie
     * [[Ajouter une parcelle|Recherche]]
