@@ -2,7 +2,7 @@ Bienvenue sur le wiki du projet FoncierCEN!
 
 1. <a href="#what">Qu'est ce que FoncierCEN?</a>
 1. <a href="#ethique">Ethique du projet</a>
-1. <a href="#foncti">Logique de fonctionnement</a>
+1. <a href="#concept">Conceots clés</a>
 
 <a name="what" />
 
@@ -38,9 +38,11 @@ Le code source de l'application est donc accessible à tous (Open Source) et peu
 
 Les contributions au développement sont les bienvenues!
 
-<a name="foncti" />
+<a name="concept" />
 
-## Logique de fonctionnement
+## Concepts clés
+
+FoncierCEN s'articule autour des concepts suivants :
 
 #### Parcelle cadastrale
 
