@@ -1,1 +1,50 @@
-Welcome to the FoncierCEN_doc wiki!
+# Bienvenue sur le wiki du projet FoncierCEN!
+
+
+1. <a href="#what">Qu'est ce que FoncierCEN?</a>
+1. <a href="#ethique">Ethique du projet</a>
+1. <a href="#foncti">Logique de fonctionnement</a>
+
+<a name="what" />
+
+## Qu'est ce que FoncierCEN?
+
+FoncierCEN est une application web qui permet de consigner toutes les informations liées à l'animation foncière réalisée par les techniciens du réseau des Conservatoire d'espaces naturels (CEN) sur l'ensemble des parcelles cadastrales d'intérêt écologique identifiées à l'échelle d'un territoire.
+
+#### Technologie employée
+
+- Back : Laravel
+- Front : Vue.js
+- Database : PostgreSQL/PostGIS
+
+#### Génèse du projet
+
+Dès le début de l'année 2019, une réflexion est menée au sein du CEN Aquitaine sur la nécéssité d'harmoniser la gestion des informations foncières, un des coeur de métier phare des CEN avec le volet connaissance.
+
+Avec la fusion des CEN Limousin, Aquitaine, et Poitou-Charentes effective au 1er janvier 2020, la Région Nouvelle-Aquitaine prévoit via son programme NéoTerra de subventionner le tout nouveau CEN Nouvelle-Aquitaine pour lancer une grande campagne de sécurisation de milieux naturels par acquisition foncière.
+
+Il faut donc développer sans délai une application qui pourra rendre compte en temps réel de l'avancée des acquisitions tout en prévoyant une intégration de l'existant à l'échelle de la Nouvelle-Aquitaine.
+
+Après une rapide analyse des besoins, le développement en interne de l'application est assuré par Rémy LEBRUN (code) et Thomas GACHET (base de données) et le recettage est assuré en continu par l'Antenne Dordogne du CEN.
+
+Après quelques mois, une première version est déployée, testée et mise en production en octobre 2019.
+
+<a name="ethique" />
+
+## Ethique du projet
+
+L'application est développée sous licence libre par le service DSI du Consevatoire d'espaces naturels de Nouvelle-Aquitaine.
+
+Le code source de l'application est donc accessible à tous (Open Source) et peut donc être librement déployée et utilisée par d'autres structures sous les conditions de la licence AGPL v3.
+
+Les contributions au développement sont les bienvenues!
+
+<a name="what" />
+
+## Logique de fonctionnement
+
+Toutes les informations sont saisies par les utilisateurs **à la parcelle cadastrale**.
+
+#### Logigramme d'événements
+
+L'animation foncière se base sur un **logigramme d'évenements** permettant de tout consigner de manière logique (notion d'événements parent/enfant) de la simple prise de contact avec un propriétaire jusqu'à l'acquisition d'une parcelle.
