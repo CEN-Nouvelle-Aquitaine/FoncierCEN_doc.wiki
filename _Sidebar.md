@@ -1,5 +1,5 @@
 * [[Introduction|Home]]
 * Fonctionnalités
- * [[Rechercher une parcelle|Recherche]]
+  * [[Rechercher une parcelle|Recherche]]
 
 
