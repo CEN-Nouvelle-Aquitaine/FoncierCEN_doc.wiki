@@ -3,6 +3,7 @@
   * [[Ethique du projet|Home#ethique]]
   * [[Concepts clés|Home#concept]]
 * Fonctionnalités
-  * [[Rechercher une parcelle|Recherche]]
+  * Recherche
+    * [[Rechercher une parcelle|Recherche]]
 
 
