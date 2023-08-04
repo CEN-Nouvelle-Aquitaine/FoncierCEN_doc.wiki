@@ -3,9 +3,8 @@
   * [[Ethique du projet|Home#ethique]]
   * [[Concepts clés|Home#concept]]
 * **Fonctionnalités**
-  * Recherche
+  * Recherche et consultation
     * [[Rechercher une parcelle|Recherche]]
-  * Consultation
   * Saisie
     * [[Ajouter une parcelle|Recherche]]
     * [[Modifier les informations d'une parcelle|Recherche]]
