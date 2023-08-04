@@ -4,6 +4,7 @@
   * [[Concepts clés|Home#concept]]
 * **Fonctionnalités**
   * Recherche et consultation
+   * [[Rechercher une parcelle|Recherche]]
     * [[Rechercher une parcelle|Recherche]]
   * Saisie
     * [[Ajouter une parcelle|Recherche]]
