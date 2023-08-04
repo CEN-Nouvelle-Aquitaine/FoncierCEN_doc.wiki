@@ -38,7 +38,7 @@ Le code source de l'application est donc accessible à tous (Open Source) et peu
 
 Les contributions au développement sont les bienvenues!
 
-<a name="what" />
+<a name="foncti" />
 
 ## Logique de fonctionnement
 
