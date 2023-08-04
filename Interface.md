@@ -4,6 +4,9 @@ Une fois connecté, le menu ***Gérer les parcelles*** nous amène au cœur de l
 
 La tiers gauche de la fenêtre est réservé à l'affichage des informations tandis que le deux-tiers droits sont réservés aux données cartographiques.
 
+![Interface](images/interface_generale.png)
+
+
 Sur la carte, les entités s'affichent de manière progressive au fur et à mesure que l'on zoome afin de maximiser la fluidité de navigation:
 
 1. Région
