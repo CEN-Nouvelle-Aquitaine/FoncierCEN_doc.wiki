@@ -18,6 +18,8 @@ Sur la carte, les entités s'affichent de manière progressive au fur et à mesu
 - Recherche : pour afficher le module de recherche 
 - Affichage : pour paramétrer ses préférences d'affichage
 
+</br>
+
 - Parcelles : activé par défaut pour effectuer des actions sur les parcelles (ajouter des parcelles non suivies ou bien consulter les informations de parcelles existantes. 
 
 3 radio boutons inactifs par défaut sont disponibles quand cet onglet est sélectionné.
