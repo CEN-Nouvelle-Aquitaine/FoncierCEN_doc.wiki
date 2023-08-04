@@ -16,6 +16,15 @@ Sur la carte, les entités s'affichent de manière progressive au fur et à mesu
 5. Aires foncières
 6. Parcelles
 
+</br>
+
+Affichage des aires foncières :
+
+![Aire](images/affichage_aire.png)
+
+</br>
+
+
 4 onglets sont disponibles dans le tiers-gauche
 
 - Recherche : pour afficher le module de recherche 
