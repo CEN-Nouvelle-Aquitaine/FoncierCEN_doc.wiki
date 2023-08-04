@@ -1,4 +1,4 @@
-L'application se veut sobre et efficace et centrée sur l'aspect cartographique.
+L'application se veut sobre et efficace et centrée sur l'**expérience cartographique**.
 
 Sur la carte, les éléments s'affichent de manière progressive au fur et à mesure que l'on zoome afin de maximiser la fluidité de navigation:
 
