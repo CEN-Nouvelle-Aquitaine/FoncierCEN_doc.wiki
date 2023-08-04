@@ -1,6 +1,6 @@
 Avant de pouvoir saisir ou consulter des informations sur une parcelle cadastrale, il faut en préambule la localiser sur la carte.
 
-FoncierCEN possède un puissant module de recherche cadastrale accessible via l'onglet ***Recherche***.
+FoncierCEN possède un puissant module de recherche accessible via l'onglet ***Recherche***.
 
 1. <a href="#entite">Recherche par entité géographique</a>
 1. <a href="#identifiant">Recherche par identifiant parcellaire</a>
@@ -10,13 +10,26 @@ FoncierCEN possède un puissant module de recherche cadastrale accessible via l'
 
 ## Recherche par entité géographique
 
+Ce type de recherche permet de se localiser rapidement selon 4 niveaux d'entité géographiques dynamiques :
+
+- Département
+- Commune
+- Section
+- Parcelle
+
+Il est très utile par exemple pour localiser des parcelles à partir d'un document notarié. 
+
+La sélection d'une entité dans la première liste déroulante a pour effect de zoomer sur l'entité correspondante sur la carte puis rendre sélectionnable la liste déroulante suivante qui s'incrémente des valeurs liées à la liste précédente.
 
 <a name="identifiant" />
 
 ## Recherche par identifiant parcellaire
 
+Ce type de recherche rapide permet de zoomer sur une parcelle à partir de son identifiant cadastral (issu d'Etalab). Il suffit pour cela de choisir le département concerné puis saisir l'identifiant
 
 
 <a name="aire" />
 
 ## Recherche par aire foncière
+
+Par autocomplétion, ce type de recherche permet de zoomer sur une aire prioritaire d'intervention foncière.
