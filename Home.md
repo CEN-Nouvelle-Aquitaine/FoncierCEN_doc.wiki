@@ -48,10 +48,12 @@ FoncierCEN s'articule autour des concepts suivants :
 
 Toutes les informations sont saisies par les utilisateurs **à la parcelle cadastrale**, entité la plus précise. Le référentiel utilisé est celui mis à disposition par [Etalab](https://cadastre.data.gouv.fr/datasets/cadastre-etalab).
 
-#### Logigramme d'événements
+#### Événements d'animation foncière
 
-L'animation foncière se base sur un **logigramme d'évenements** permettant de tout consigner de manière logique (notion d'événements parent/enfant), de la simple prise de contact avec un propriétaire jusqu'à l'acquisition d'une parcelle.
+L'animation foncière se base sur un **logigramme d’événements** permettant de consigner de manière logique (notion d'événements parent/enfant) l'enchaînement des actions réalisées sur une parcelle, de la simple prise de contact avec un propriétaire jusqu'à l'acquisition.
 
 #### Catégorie d'animation foncière
 
 De manière automatique, une parcelle est ainsi classée dans une catégorie d'animation foncière selon le dernier événement associé. On peut ainsi connaître en temps réel les parcelles en **maîtrise foncière ou d'usage** par le CEN (MFU)
+
+
