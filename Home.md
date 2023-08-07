@@ -22,7 +22,7 @@ Ces informations brutes sont ainsi mobilisables dynamiquement pour construire et
 - Front : Vue.js
 - Database : PostgreSQL/PostGIS
 - Authentifiaction avec Keycloak
-- Dépoiement via Docker
+- Déploiement via Docker
 
 La mise à jour des référentiels ainsi que les intégrations en masse sont réalisées avec l'ETL FME Form et sa version serveur FME Flow.
 

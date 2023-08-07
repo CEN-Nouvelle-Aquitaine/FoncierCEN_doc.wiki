@@ -10,10 +10,9 @@
     * [[Gestion de l'affichage|Affichage#gestion]]
     * [[Rechercher une entité|Recherche]]
   * Saisie des informations
-    * [[Ajouter une parcelle|Recherche]]
-    * [[Modifier les informations d'une parcelle|Recherche]]
-    * [[Ajouter un événement|Recherche]]
-    * [[Modifier un événement|Recherche]]
+    * [[Ajouter/modifier une parcelle|Saisie#parcelle]]
+    * [[Ajouter un événement|Saisie#addevent]]
+    * [[Modifier un événement|Saisie#updateevent]]
   * Accéder aux informations de propriétaire
 
 

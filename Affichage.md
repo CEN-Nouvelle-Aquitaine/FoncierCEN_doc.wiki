@@ -16,7 +16,7 @@ La tiers gauche de la fenêtre est réservé à l'affichage des informations tan
 ![Interface](images/interface_generale.png)
 
 
-4 onglets sont disponibles dans le tiers-gauche
+4 onglets sont disponibles dans le tiers-gauche :
 
 - *Recherche* : pour afficher le module de recherche (voir la section [*Rechercher une entité*](Recherche)))
 - *Affichage* : pour paramétrer l'affichage (voir la section [*Gestion de l'affichage*](Affichage#gestion))
@@ -63,7 +63,7 @@ A un certain niveau de zoom, les informations renseignées dans FoncierCEN appar
 
 ### Parcelles suivies
 
-Les parcelles suivies en animation foncière s'affichent sur la carte selon deux styles :
+Les parcelles suivies en animation foncière s'affichent sur la carte selon deux styles (voir la section [*Gestion de l'affichage*](Affichage#gestion) pour basculer entre les deux) :
 
 * la catégorie d'animation foncière en cours (selon le dernier événément en cours sur la parcelle)
 * la priorité (selon la priorité d'intervention spécifiée sur la parcelle)
@@ -93,3 +93,10 @@ Les parcelles suivies en animation foncière s'affichent sur la carte selon deux
 
 Une personnalisation de l'affichage est disponible via l'onglet *Affichage*, qui a pour effet de faire apparaître un volet sur la gauche sans incidence sur une éventuelle saisie ou recherche en cours.
 
+### Modifier le style des parcelles suivies
+
+Via l'onglet *Analyse thématique*, on peut peut choisir les informations à afficher (voir la section *Gestion de l'affichage*](Affichage#saisie))
+
+Le deuxième onglet *Ressources* permet d'afficher sur la carte des informations supplémentaires comme par exemple des périmètres d'intérêt écologique.
+
+Le troisième onglet *Options* permet d'activer ou non l'affichage des informations sous forme de pop-up pour les parcelles suivies
