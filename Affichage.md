@@ -82,9 +82,6 @@ Les parcelles suivies en animation foncière s'affichent sur la carte selon deux
 
 
 
-
-
-
 <br>
 
 *Exemple d'affichage des parcelles suivies selon leur priorité d'intervention :*
@@ -95,3 +92,4 @@ Les parcelles suivies en animation foncière s'affichent sur la carte selon deux
 ## Gestion de l'affichage
 
 Une personnalisation de l'affichage est disponible via l'onglet *Affichage*, qui a pour effet de faire apparaître un volet sur la gauche sans incidence sur une éventuelle saisie ou recherche en cours.
+
