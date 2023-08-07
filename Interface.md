@@ -4,6 +4,9 @@ Une fois connecté, le menu ***Gérer les parcelles*** nous amène au cœur de l
 
 La tiers gauche de la fenêtre est réservé à l'affichage des informations tandis que le deux-tiers droits sont réservés aux données cartographiques.
 
+<br>
+
+*Interface générale de l'application :*
 ![Interface](images/interface_generale.png)
 
 
@@ -18,8 +21,7 @@ Sur la carte, les entités s'affichent de manière progressive au fur et à mesu
 
 </br>
 
-Affichage des aires foncières :
-
+*Affichage des aires foncières :*
 ![Aire](images/affichage_aire.png)
 
 </br>
