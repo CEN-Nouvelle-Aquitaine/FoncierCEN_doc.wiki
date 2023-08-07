@@ -3,8 +3,9 @@
   * [[Ethique du projet|Home#ethique]]
   * [[Concepts clés|Home#concept]]
 * **Fonctionnalités**
-  * [[Interface de l'application|Interface]]
+  * [[Interface générale|Interface]]
   * Consultation et recherche
+    * [[Affichage des parcelles|Affichage]]
     * [[Rechercher une entité|Recherche]]
   * Préférences d'affichage
   * Saisie

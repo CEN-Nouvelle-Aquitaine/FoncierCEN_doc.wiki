@@ -14,11 +14,15 @@ Bienvenue sur le wiki du projet FoncierCEN!
 
 FoncierCEN est une application web qui permet de consigner toutes les informations liées à l'animation foncière réalisée par les techniciens du réseau des Conservatoire d'espaces naturels (CEN) sur l'ensemble des parcelles cadastrales d'intérêt écologique identifiées à l'échelle d'un territoire.
 
+Ces informations brutes sont ainsi mobilisables dynamiquement pour construire et partager des données métier de qualité ainsi que des indicateurs fiables.
+
 #### Technologie employée
 
 - Back : Laravel
 - Front : Vue.js
 - Database : PostgreSQL/PostGIS
+- Authentifiaction avec Keycloak
+- Dépoiement via Docker
 
 La mise à jour des référentiels ainsi que les intégrations en masse sont réalisées avec l'ETL FME Form et sa version serveur FME Flow.
 
@@ -56,7 +60,7 @@ Toutes les informations sont saisies par les utilisateurs **à la parcelle cadas
 
 - #### Événements d'animation foncière
 
-L'animation foncière se base sur un **logigramme d’événements** permettant de consigner de manière logique (notion d'événements parent/enfant) l'enchaînement des actions réalisées sur une parcelle, de la simple prise de contact avec un propriétaire jusqu'à l'acquisition.
+L'animation foncière se base sur un **logigramme d’événements** permettant de consigner de manière logique (notion d'événements parent/enfant) l'enchaînement des actions réalisées sur une **parcelle suivie**, de la simple prise de contact avec un propriétaire jusqu'à l'acquisition.
 
 - #### Catégorie d'animation foncière
 
@@ -66,7 +70,7 @@ De manière automatique, une parcelle est ainsi classée dans une catégorie d'a
 
 Les parcelles peuvent être regroupées entre elles au sein d'une aire prioritaire d'intervention foncière. Cela permet de définir des territoires cohérents dans lesquels les parcelles sont suivies en animation foncière.
 
-- #### Site gérés
+- #### Site géré
 
-Au sein d'une Aire prioritaire d'intervention foncière, les parcelles maîtrisées (en MFU) peuvent être regroupées entre elles au sein d'un ou plusieurs sites gérés. Cette entité de référence est la base du travail du CEN pour mener ses actions de gestion et de restauration des milieux naturels ainsi que la mise en place de suivi écologiques.
+Au sein d'une aire prioritaire d'intervention foncière, les parcelles maîtrisées (en MFU) peuvent être regroupées entre elles au sein d'un ou plusieurs sites gérés. Cette entité de référence est la base du travail du CEN pour mener ses actions de gestion et de restauration des milieux naturels ainsi que la mise en place de suivi écologiques.
 
