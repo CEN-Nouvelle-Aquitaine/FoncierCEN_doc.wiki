@@ -1,5 +1,67 @@
 
-## Parcelles suivies
+<a name="interface" />
+
+## Interface générale
+
+
+L'application se veut sobre et efficace et centrée sur l'**expérience cartographique**.
+
+Une fois connecté, le menu ***Gérer les parcelles*** nous amène au cœur de l'application.
+
+La tiers gauche de la fenêtre est réservé à l'affichage des informations tandis que les deux-tiers droits sont réservés aux données cartographiques.
+
+<br>
+
+*Aperçu de l'interface générale :*
+![Interface](images/interface_generale.png)
+
+
+4 onglets sont disponibles dans le tiers-gauche
+
+- *Recherche* : pour afficher le module de recherche 
+- *Affichage* : pour paramétrer l'affichage
+- *Parcelles* : activé par défaut pour effectuer des actions sur les parcelles (ajouter des parcelles non suivies ou bien consulter les informations de parcelles existantes)
+- *Animation* : pour ajouter ou modifier des événements d'animation foncière sur des parcelles suivies
+
+
+</br>
+
+<a name="admin" />
+
+## Affichage des entités administratives
+
+Les entités administratives s'affichent sur la carte au fur et à mesure du zoom effectué.
+
+1. Région
+2. Département
+3. Commune
+4. Section cadastrale
+6. Parcelles
+
+<br>
+
+*Exemple d'affichage des sections cadastrales et des parcelles:*
+![affichage_entites](images/affichage_entites.png)
+
+
+
+<a name="saisie" />
+
+## Affichage des informations saisies
+
+A un certain niveau de zoom, les informations renseignées dans FoncierCEN apparaissent en plus des entités administratives de manière intéractive :
+
+1. Aires prioritaires d'intervention foncière (apparaîssent au niveau de zoom communal) 
+2. Parcelles suivies (apparaîssent au niveau de zoom parcellaire)
+
+
+### Aires foncières
+
+*Exemple d'affichage d'une aire foncière et ses renseignements basiques sous forme de pop-up :*
+![Aire](images/affichage_aires.png)
+
+
+### Parcelles suivies
 
 Les parcelles suivies en animation foncière s'affichent sur la carte selon deux styles :
 
@@ -13,7 +75,7 @@ Les parcelles suivies en animation foncière s'affichent sur la carte selon deux
 
 | categorie                    | couleur   |   |   |   |
 |------------------------------|-----------|---|---|---|
-| Animation foncière à engager | `#ff0000` |   |   |   |
+| Animation foncière à engager |           |   |   |   |
 |                              |           |   |   |   |
 |                              |           |   |   |   |
 
@@ -27,3 +89,5 @@ Les parcelles suivies en animation foncière s'affichent sur la carte selon deux
 
 *Exemple d'affichage des parcelles suivies selon leur priorité d'intervention :*
 ![af_interet](images/affichage_interet.png)
+
+
