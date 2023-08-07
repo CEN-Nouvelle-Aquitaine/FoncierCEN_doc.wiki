@@ -19,7 +19,7 @@ La tiers gauche de la fenêtre est réservé à l'affichage des informations tan
 4 onglets sont disponibles dans le tiers-gauche
 
 - *Recherche* : pour afficher le module de recherche 
-- *Affichage* : pour paramétrer l'affichage
+- *Affichage* : pour paramétrer l'affichage (voir la section [Gestion de l'affichage]([Affichage#gestion]))
 - *Parcelles* : activé par défaut pour effectuer des actions sur les parcelles (ajouter des parcelles non suivies ou bien consulter les informations de parcelles existantes)
 - *Animation* : pour ajouter ou modifier des événements d'animation foncière sur des parcelles suivies
 
@@ -90,4 +90,8 @@ Les parcelles suivies en animation foncière s'affichent sur la carte selon deux
 *Exemple d'affichage des parcelles suivies selon leur priorité d'intervention :*
 ![af_interet](images/affichage_interet.png)
 
+<a name="gestion" />
 
+## Gestion de l'affichage
+
+Une personnalisation de l'affichage est disponible via l'onglet *Affichage*, qui a pour effet de faire apparaître un volet sur la gauche sans incidence sur une éventuelle saisie ou recherche en cours.

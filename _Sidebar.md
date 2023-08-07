@@ -7,8 +7,9 @@
   * Consultation des informations
     * [[Entités administratives|Affichage#admin]]
     * [[Informations saisies|Affichage#saisie]]
-    * [[Rechercher une entité|Recherche]]
-  * Préférences d'affichage
+    * [[Gestion de l'affichage|Affichage#gestion]]
+  * [[Rechercher une entité|Recherche]]
+  
   * Saisie
     * [[Ajouter une parcelle|Recherche]]
     * [[Modifier les informations d'une parcelle|Recherche]]
