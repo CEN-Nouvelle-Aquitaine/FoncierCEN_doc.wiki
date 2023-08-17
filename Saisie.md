@@ -9,16 +9,21 @@ Dans l'onglet *Parcelle*, il faut rendre actif le bouton *Ajouter* puis cliquer 
 
 Cette action a pour effet de mettre en surbrillance la parcelle ajoutée et d'activer sur le tiers-gauche le formulaire de saisie des informations de la parcelle.
 
+ ### Ajout multiple
 
-Il est possible d'ajouter plusieurs parcelles en même temps en cliquant sur chaque parcelle. Les informations saisies seront ainsi les mêmes pour toute la sélection.
+Il est possible d'ajouter plusieurs parcelles en même temps en cliquant sur chaque parcelle. Les informations saisies seront ainsi les mêmes pour toute la sélection. 
+Le nombre et la surface totale des parcelles sélectionnées s'incrémente automatiquement selon la sélection.
 
 Pour enlever une parcelle sélectionnée, il suffit de cliquer de nouveau dessus.
 
-Pour modifier les informations d'une parcelle déjà suivie, il faut activer le bouton *Modifier* puis cliquer sur la parcelle concernée. On ne peut modifier les informations d'une parcelle que pour une parcelle à la fois.
 
+ ### Saisie des informations liées à la parcelle
 
 *Interface de saisie des informations d'une parcelle:*
 ![Ajout](images/ajout_parcelle.png)
+
+</br>
+Pour modifier les informations d'une parcelle déjà suivie, il faut activer le bouton *Modifier* puis cliquer sur la parcelle concernée. On ne peut modifier les informations d'une parcelle que pour une parcelle à la fois.
 
 </br>
 
@@ -56,14 +61,53 @@ Il est important de spécifier l'usage si des indicateurs sont mis en place sur 
 
 Champ libre de commentaires
 
+ ### Validation des informations
+
+ En mode ajout de parcelle, il faut cliquer sur le bouton *Valider le choix des parcelles* afin d'indiquer un premier événément d'animation foncière à rattacher aux pacelles ajoutées, un parcelle ne pouvant pas être rajoutée sans événément (voir la section ci-dessous)
+
+ Lors de la modification d'une parcelle, seules les informations liées à la parcelle peuvent être modifiées. Il faut donc cliquer sur le bouton *Enregistrer* afin de valider les modifications.
+
+
+### Supprimer une parcelle
+
+La suppression d'une parcelle est possible en mode modification de parcelle, via le bouton *Supprimer*.
+Cette action est irreversible et a pour conséquence de supprimer également tous ses événéments liés. 
+
+La suppression est à manipuler avec précaution; on l'utilisera uniquement pour enlever une parcelle suite à une erreur d'ajout. Pour indiquer que l'on ne veut plus suivre une parcelle, il vaut mieux utiliser l'événément d'animation adéquat afin de conserver tout l'historique.
 
 </br>
+
 
 <a name="addevent" />
 
 ## Ajouter un événement d'animation foncière
 
 </br>
+
+L'ajout d'un événément d'animation foncière est possible en sélectionnant l'onglet *Animation* puis en rendant actif le bouton *Ajouter* (ou bien lors de l'ajout de parcelles suivies)
+
+Pour ajouter un événément à une parcelle suivie, il faut alors cliquer sur la parcelle concernée afin d'afficher les informations liées à l'événément.
+
+### Ajout d'un même événement sur plusieurs parcelles
+
+Il est possible de sélectionner plusieurs parcelles pour leur rajouter le même événénement seulement si ces parcelles ont le même événement en cours. Le cas échéant, un message *Action groupée impossible* apparaît.
+
+Certains événéments ont pour effet de créer un lot de parcelles (voir ci-dessous), ces parcelles étant alors indissociables. Le fait de cliquer sur une des parcelles du lot a pour effet de sélectionner automatiquement les autres parcelles de ce lot.
+
+### Saisie des informations liées à l'événement d'animation foncière
+
+Les champs disponibles à la saisie pour un événement sont les suivants :
+
+
+- **Evenement** (liste déroulante)
+- **Date de l'événement** (calendrier)
+- **Commentaires** (texte)
+
+### Notion de lot
+
+Les champs disponibles à la saisie pour un lot (selon l'événement) sont les suivants  :
+
+
 
 <a name="updateevent" />
 
