@@ -105,7 +105,7 @@ Via l'onglet *Analyse thématique*, on peut peut choisir le style d'affichage de
 
 Le deuxième onglet *Ressources* permet d'afficher sur la carte des informations supplémentaires comme par exemple des périmètres d'intérêt écologique.
 
-Une gestion de l'affichage et disponible par couche.
+Une gestion de l'affichage est disponible par couche.
 
 ### Pop-up des informations sur les parcelles suivies
 
