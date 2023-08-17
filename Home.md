@@ -26,7 +26,7 @@ Ces informations brutes sont ainsi mobilisables dynamiquement pour construire et
 
 La mise à jour des référentiels ainsi que les intégrations en masse sont réalisées avec l'ETL FME Form et sa version serveur FME Flow.
 
-#### Génèse du projet
+#### Génèse et historique du projet
 
 Dès le début de l'année 2019, une réflexion est menée au sein du CEN Aquitaine sur la nécéssité d'harmoniser la gestion des informations foncières, un des coeur de métier phare des CEN avec le volet connaissance.
 
@@ -34,7 +34,7 @@ Avec la fusion des CEN Limousin, Aquitaine, et Poitou-Charentes effective au 1er
 
 Il faut donc développer sans délai une application qui pourra rendre compte en temps réel de l'avancée des acquisitions tout en prévoyant une intégration de l'existant à l'échelle de la Nouvelle-Aquitaine.
 
-Après une rapide analyse des besoins, le développement en interne de l'application est assuré par Rémy LEBRUN (code) et Thomas GACHET (base de données) et le recettage est assuré en continu par l'Antenne Dordogne du CEN.
+Après une rapide analyse des besoins, le développement en interne de l'application est assuré par Rémy LEBRUN (code) et Thomas GACHET (base de données), le recettage étant assuré en continu par l'Antenne Dordogne du CEN.
 
 En quelques mois, une première version est déployée, testée et mise en production en octobre 2019.
 

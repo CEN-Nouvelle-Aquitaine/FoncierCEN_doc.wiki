@@ -5,7 +5,7 @@
 * **Fonctionnalités**
   * Consultation des informations
     * [[Interface générale|Affichage#interface]]
-    * [[Entités administratives|Affichage#admin]]
+    * [[Référentiel administratif|Affichage#admin]]
     * [[Informations saisies|Affichage#saisie]]
     * [[Gestion de l'affichage|Affichage#gestion]]
     * [[Rechercher une entité|Recherche]]
