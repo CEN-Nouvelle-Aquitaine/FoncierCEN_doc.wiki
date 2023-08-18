@@ -21,7 +21,7 @@ La tiers gauche de la fenêtre est réservé à l'affichage des informations tan
 - *Recherche* : pour afficher le module de recherche (voir la section [*Rechercher une entité*](Recherche))
 - *Affichage* : pour paramétrer l'affichage (voir la section [*Gestion de l'affichage*](Affichage#gestion))
 - *Parcelles* : activé par défaut pour effectuer des actions sur les parcelles (ajouter des parcelles non suivies ou bien consulter les informations de parcelles existantes)
-- *Animation* : pour ajouter ou modifier des événements d'animation foncière sur des parcelles suivies
+- *Animation* : pour ajouter/modifier ou consulter des événements d'animation foncière sur des parcelles suivies
 
 
 </br>
@@ -115,3 +115,9 @@ Le troisième onglet *Options* permet d'activer ou non l'affichage au survol d'u
 
 *Affichage du résumé des informations liées au survol de la parcelle suivie:*
 ![popup_parcelle](images/popup_parcelle.png)
+
+<br>
+<a name="consult_af" />
+
+## Afficher l'historique de l'animation foncière sur une parcelle
+

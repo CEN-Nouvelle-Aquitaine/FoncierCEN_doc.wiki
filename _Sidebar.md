@@ -5,8 +5,9 @@
 * **Fonctionnalités**
   * Consultation des informations
     * [[Interface générale|Affichage#interface]]
-    * [[Référentiel administratif|Affichage#admin]]
-    * [[Informations saisies|Affichage#saisie]]
+    * [[Affichage du référentiel administratif|Affichage#admin]]
+    * [[Affichage des informations saisies|Affichage#saisie]]
+    * [[Consulter l'historique de l'animation foncière|Affichage#consult_af]]
     * [[Gestion de l'affichage|Affichage#gestion]]
     * [[Rechercher une entité|Recherche]]
   * Saisie des informations
