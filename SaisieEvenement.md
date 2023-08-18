@@ -57,5 +57,5 @@ La modification d'un événément d'animation foncière est possible en sélecti
 
 La modification n'est pas possible sur des parcelles liées par un lot.
 
-*Exemple de modification de l'événement sur un parcelle suivie:*
+*Exemple de modification de l'événement sur une parcelle suivie:*
 ![Ajout](images/modification_event.png)
