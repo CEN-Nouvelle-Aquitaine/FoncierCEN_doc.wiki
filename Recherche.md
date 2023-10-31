@@ -1,6 +1,8 @@
-FoncierCEN possède un puissant module de recherche géographique accessible via l'onglet ***Recherche*** qui a pour effet de faire apparaître un volet sur la gauche sans incidence sur une éventuelle saisie en cours. 
+FoncierCEN possède un puissant outil de recherche géographique accessible via l'onglet ***Recherche*** qui a pour effet de faire apparaître un volet sur la gauche sans incidence sur une éventuelle saisie en cours. 
 
-Il y a 3 possibilité de recherche qui permettent de zommer sur la carte  :
+Le fonctionnement est le même pour les deux modules _Animation foncière_ et _Sites gérés_.
+
+3 types de recherche sont disponibles :
 
 1. <a href="#entite">Recherche par entité administrative</a>
 1. <a href="#identifiant">Recherche par identifiant parcellaire</a>
@@ -38,3 +40,7 @@ Ce type de recherche rapide permet de zoomer sur une parcelle à partir de son i
 ## Recherche par aire foncière
 
 Par autocomplétion, ce type de recherche permet de zoomer sur une aire prioritaire d'intervention foncière.
+
+## Recherche par site géré
+
+Par autocomplétion, ce type de recherche permet de zoomer sur un site géré.

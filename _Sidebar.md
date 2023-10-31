@@ -3,17 +3,22 @@
   * [[Ethique du projet|Home#ethique]]
   * [[Concepts clés|Home#concept]]
 * **Fonctionnalités**
-  * Consultation des informations
-    * [[Interface générale|Affichage#interface]]
-    * [[Affichage du référentiel administratif|Affichage#admin]]
-    * [[Affichage des informations saisies|Affichage#saisie]]
-    * [[Consulter l'historique de l'animation foncière|Affichage#consult_af]]
-    * [[Gestion de l'affichage|Affichage#gestion]]
+    * [[Interface générale|Interface#interface]]
+    * [[Affichage du référentiel administratif|Interface#admin]]
     * [[Rechercher une entité|Recherche]]
-  * Saisie des informations
+    * [[Gestion de l'affichage|Interface#gestion]]
+  * Consultation des informations : animation foncière
+    * [[Affichage des informations saisies|Affichage_af#saisie]]
+    * [[Consulter l'historique de l'animation foncière|Affichage_af#consult_af]]
+  * Consultation des informations : sites gérés
+    * [[Affichage des informations saisies|Affichage_mfu#saisie]]
+  * Saisie des informations : animation foncière
     * [[Ajouter/modifier une parcelle|SaisieParcelle#parcelle]]
     * [[Ajouter un événement|SaisieEvenement#addevent]]
     * [[Modifier un événement|SaisieEvenement#updateevent]]
+  * Saisie des informations : sites gérés
+    * [[Rattacher une parcelle à son site géré|SaisieSite#rattachement]]
+    * [[Ajouter un site géré|SaisieSite#ajout_site]]
   * Accéder aux informations de propriétaire
 
 
