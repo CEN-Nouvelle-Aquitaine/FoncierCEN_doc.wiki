@@ -2,6 +2,13 @@
 
 ## Ajouter un événement d'animation foncière
 
+La saisie et la modification des événements d'animation foncière se base sur un logigramme afin de respecter un ordre logique d'enchaînement.
+
+Pour des raisons de lisibilité, le logigramme a été scindé en deux parties qui sont consultables en pdf:
+
+- ![logigramme de la maîtrise par acquisition](logigrammes/logigramme_maitrise_acquisition.pdf)
+- ![logigramme de la maîtrise hors acquisition](logigrammes/logigramme_maitrise_hors_acquisition.pdf)
+
 </br>
 
 L'ajout d'un événément d'animation foncière est possible en sélectionnant l'onglet *Animation* puis en rendant actif le bouton *Ajouter* ou bien lors de l'ajout de parcelles suivies.
