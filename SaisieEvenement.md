@@ -1,3 +1,4 @@
+<base target="_blank">
 <a name="addevent" />
 
 ## Ajouter un événement d'animation foncière
@@ -6,8 +7,8 @@ La saisie et la modification des événements d'animation foncière se base sur 
 
 Pour des raisons de lisibilité, le logigramme a été scindé en deux parties qui sont consultables en pdf:
 
-- [logigramme de la maîtrise par acquisition](logigrammes/logigramme_maitrise_acquisition.pdf){:target="_blank"}
-- [logigramme de la maîtrise hors acquisition](logigrammes/logigramme_maitrise_hors_acquisition.pdf){:target="_blank"}
+- [logigramme de la maîtrise par acquisition](logigrammes/logigramme_maitrise_acquisition.pdf)
+- [logigramme de la maîtrise hors acquisition](logigrammes/logigramme_maitrise_hors_acquisition.pdf)
 
 </br>
 
